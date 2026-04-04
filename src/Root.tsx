@@ -1,12 +1,12 @@
 import {Composition} from 'remotion';
-import {MyComp} from './MyComp';
+import {WFEPromo} from './WFEPromo';
 
 export const Root: React.FC = () => {
 	return (
 		<>
 			<Composition
-				id="MyComp"
-				component={MyComp}
+				id="WFEPromo"
+				component={WFEPromo}
 				durationInFrames={300}
 				width={1920}
 				height={1080}

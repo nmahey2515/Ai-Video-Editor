@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "npx remotion studio src/index.ts",
-    "build": "npx remotion render src/index.ts MyComp out/video.mp4",
+    "build": "npx remotion render src/index.ts WFEPromo out/video.mp4",
     "preview": "npx remotion preview src/index.ts"
   },
   "repository": {
